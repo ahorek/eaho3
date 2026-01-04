@@ -1,0 +1,21 @@
+<app_info>
+ <app>
+    <name>einstein_O4MD</name>
+ </app>
+ <file_info>
+   <name>eah_HierarchSearchGCT_mt</name>
+   <executable/>
+ </file_info>
+
+<app_version>
+    <app_name>einstein_O4MD</app_name>
+    <version_num>201</version_num>
+    <cmdline>--nthreads 4</cmdline>
+    <avg_ncpus>4</avg_ncpus>
+    <file_ref>
+      <file_name>eah_HierarchSearchGCT_mt</file_name>
+      <main_program/>
+    </file_ref>
+</app_version>
+</app_info>
+
